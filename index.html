@@ -1,59 +1,16 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" class="dark">
   <head>
-    <title>Frantic Noise</title>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, height=device-height" />
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
-    <link rel="stylesheet" href="css/styles.css" />
-    <link rel="icon" href="img/tab.webp"/>
-    <link rel="icon" type="image/png" href="img/tab.webp"/>
-    
-    <script type="module" src="src/menu.js"></script>
-    <script type="module">
-      const queryString = window.location.search;
-
-      const urlParams = new URLSearchParams(queryString);
-
-      import { createIframe } from "./src/script.js";
-
-      if (urlParams.has('page') === true)  {
-        createIframe(urlParams.get('page') + '.html');
-      } else {
-        createIframe("landing.html");
-      }  
-     
-    </script>
-    <script src="src/vanta/three.min.js"></script>
-    <script src="src/vanta/vanta.net.min.js"></script>
-    <script type="module" src="src/script.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#171223" />
+    <meta name="description" content="Frantic Noise: psychedelic electronic music, synth preset banks, and tools for music producers." />
+    <link rel="icon" type="image/webp" href="/img/tab.webp" />
+    <title>Frantic Noise</title>
   </head>
-<html>
-    
-    <body>
-      <div class="mainlandingparent">
-        <div id="container" style="width:100%;max-height:100%;">
-        
-            <div id="header" class="header"></div>
-            <div id="myNav" class="wrapper"></div>
-            <div id="ifram1e" class="wrapper"></div>
-            <div id="footer" class="footer"></div>   
-        </div>
-      </div>
-    </body>
-   
+  <body>
+    <div id="root"></div>
+    <noscript>Enable JavaScript to browse Frantic Noise.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
-
-<script> 
-  VANTA.NET({
-    el: 'body',
-    mouseControls: true,
-    touchControls: true,
-    gyroControls: false,
-    minHeight: 1396,
-    minWidth: 275.0,
-    scale: 1.0,
-    scaleMobile: 1.0,
-  });
-</script>
