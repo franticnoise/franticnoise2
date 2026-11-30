@@ -1,0 +1,109 @@
+src/components/ui/card.tsx
+  s_6aa0848b039142::t_fb20f27597743d 2
+  s_6aa0848b039142::t_4a5cebec7e96e5 1
+  s_6aa0848b039142::t_55cdc9702dc9b4 3-5
+  s_6aa0848b039142::t_9b488bb5aa0f0b 6-91
+src/components/live-background.tsx
+  s_6aa0848b039142::t_3ab2ed3532d9e6 40
+  s_6aa0848b039142::t_891fe6744d8e5a 1-39,41-75
+src/components/ui/badge.tsx
+  s_6aa0848b039142::t_fb20f27597743d 3
+  s_6aa0848b039142::t_697e1437f5f197 1-2
+  s_6aa0848b039142::t_653e9bc0ead260 4-6
+  s_6aa0848b039142::t_1252bd06eb4119 7-47
+tsconfig.json
+  s_6aa0848b039142::t_cea0eca44be5c6 3-22
+  s_6aa0848b039142::t_6f3ec726d14658 1-2
+  s_6aa0848b039142::t_8914d5c1dc759a 23
+src/index.css
+  s_6aa0848b039142::t_5b235705aa5eb6 80,97,104,109,145,207,231,238-239,255-257,266,271-273
+  s_6aa0848b039142::t_d528707b71acf1 247-251
+  s_6aa0848b039142::t_fb20f27597743d 2-54,56-79,81-96,98-103,105-108,110-144,146-206,208-230,232-237,240-246,252-254,258-265,267-270,274-282,285-286,290-295
+  s_6aa0848b039142::t_c0f2df89080c96 283,287-289
+  s_6aa0848b039142::t_d1693020633aee 55,284
+  s_6aa0848b039142::t_06edd96ebb3304 1
+src/lib/utils.ts
+  s_6aa0848b039142::t_891fe6744d8e5a 1-6
+src/components/ui/label.tsx
+  s_6aa0848b039142::t_fb20f27597743d 4
+  s_6aa0848b039142::t_1cc50d82e6e1e4 1-3
+  s_6aa0848b039142::t_5c85676a935dbe 5-7
+  s_6aa0848b039142::t_66aaa17c87348e 8-23
+index.html
+  s_6aa0848b039142::t_891fe6744d8e5a 1-16
+src/main.tsx
+  s_6aa0848b039142::t_891fe6744d8e5a 1-15
+src/components/pages.tsx
+  s_6aa0848b039142::t_0dbb6221b57d3a 2,4-81,135-136,138,140-141,143-151,153-156,158-197,201-203,205-206,214-216,226-227,235-257,259-261
+  s_6aa0848b039142::t_d528707b71acf1 82-134,137,139,142,152,157
+  s_6aa0848b039142::t_5b235705aa5eb6 1,3,198-200,204,207-213,217-225,228-234,258
+src/components/ui/dropdown-menu.tsx
+  s_6aa0848b039142::t_fb20f27597743d 2
+  s_6aa0848b039142::t_a88d34c9b19f47 1
+  s_6aa0848b039142::t_30d34d3c0734b4 3-5
+  s_6aa0848b039142::t_42afa8367c4bc3 6-254
+components.json
+  s_6aa0848b039142::t_06edd96ebb3304 1-22
+src/components/catalog.tsx
+  s_6aa0848b039142::t_5b235705aa5eb6 8-11,46-52,65,135-140
+  s_6aa0848b039142::t_0dbb6221b57d3a 1-7,12-45,53-64,66-96,98-134,141-146
+  s_6aa0848b039142::t_adb1e61c42e4f2 97
+README.md
+  s_6aa0848b039142::t_d528707b71acf1 13-15
+  s_6aa0848b039142::t_fb20f27597743d 10-12
+  s_6aa0848b039142::t_4e2ca148529599 16-18
+  s_6aa0848b039142::t_0c9f102631cdda 19-24
+src/components/site-header.tsx
+  s_6aa0848b039142::t_891fe6744d8e5a 2-28,30-34,36,39,43-49,57-68,70-79,83-86,88-92,94-113
+  s_6aa0848b039142::t_5b235705aa5eb6 80-82
+  s_6aa0848b039142::t_a04c4d2e251bb8 1,29,35,37-38,40-42,50-56,69,87,93
+src/gumroad.json
+  s_6aa0848b039142::t_61148b39fb3cf1 24-60
+  s_6aa0848b039142::t_7cf141a0a95243 21-23
+  s_6aa0848b039142::t_8525e90b4060c4 1-20
+.gitignore
+  s_6aa0848b039142::t_06edd96ebb3304 1-2
+src/components/ui/button.tsx
+  s_6aa0848b039142::t_fb20f27597743d 3
+  s_6aa0848b039142::t_c673a517008a0b 1-2
+  s_6aa0848b039142::t_52208ad8b9c903 4-6
+  s_6aa0848b039142::t_3db01281991095 7-63
+src/components/ui/input.tsx
+  s_6aa0848b039142::t_fb20f27597743d 2
+  s_6aa0848b039142::t_c2eac18f56c748 1
+  s_6aa0848b039142::t_86059edf99bbab 3-5
+  s_6aa0848b039142::t_e65d303f19e2aa 6-20
+package.json
+  s_6aa0848b039142::t_fb20f27597743d 17-19,23-25
+  s_6aa0848b039142::t_06edd96ebb3304 1-16,21-22,26-37
+  s_6aa0848b039142::t_b6f843bbbee0e7 20
+vite.config.ts
+  s_6aa0848b039142::t_06edd96ebb3304 1-11
+src/app.tsx
+  s_6aa0848b039142::t_0dbb6221b57d3a 2-32,34-39,42-47,49-56
+  s_6aa0848b039142::t_a04c4d2e251bb8 1,33,40-41,48
+src/site.ts
+  s_6aa0848b039142::t_891fe6744d8e5a 1-32
+package-lock.json
+  s_6aa0848b039142::t_f00a342d23a588 1-4495
+src/vanta/three.min.js
+  s_6aa0848b039142::t_5cd85c5943ad1c 1-2
+src/vanta/vanta.net.min.js
+  s_6aa0848b039142::t_2c99f010750aec 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0bacc38304d8a1944eda539da81d2a0d99a19617",
+  "prompts": {},
+  "sessions": {
+    "s_6aa0848b039142": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "c9415d2b-fbe0-42c8-900f-cf647a3bfc04",
+        "model": "unknown"
+      },
+      "human_author": "Matias Benamo <mbenamo+cisco@cisco.com>"
+    }
+  }
+}
