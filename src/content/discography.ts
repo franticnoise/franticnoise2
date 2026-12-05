@@ -20,6 +20,34 @@ export const compilationCredits: readonly Credit[] = [
     url: "https://namorecords.bandcamp.com/track/frantic-noise-insomnia", platform: "Bandcamp", embed: { kind: "track", id: 3311133779 },
   },
   {
+    title: "Supernovae", artist: "Frantic Noise & Audioscream", release: "Star Beings 3", label: "Pleiadian Records", year: 2023,
+    url: "https://pleiadianrecords.bandcamp.com/track/supernovae", platform: "Bandcamp", embed: { kind: "track", id: 1485817153 },
+  },
+  {
+    title: "Sidereal", artist: "Quantum Mechanica & Frantic Noise", release: "Star Beings 2", label: "Pleiadian Records", year: 2020,
+    url: "https://pleiadianrecords.bandcamp.com/track/sidereal", platform: "Bandcamp", embed: { kind: "track", id: 1524054793 },
+  },
+  {
+    title: "Alien Devices (175 BPM)", artist: "Tyamat & Frantic Noise", release: "Cosmic Encounters I", label: "Tyamat", year: 2020,
+    url: "https://tyamat.bandcamp.com/track/tyamat-frantic-noise-alien-devices-175-bpm", platform: "Bandcamp", embed: { kind: "track", id: 3982376202 },
+  },
+  {
+    title: "Golden Brown", artist: "Frantic Noise & The Pan Piper", release: "Lankavatara Sutra", label: "Atman Records", year: 2018,
+    url: "https://atman-records.bandcamp.com/track/frantic-noise-the-pan-piper-golden-brown", platform: "Bandcamp", embed: { kind: "track", id: 3942952321 },
+  },
+  {
+    title: "Psychedelic Trance", artist: "Frantic Noise & Orestis (feat. Silly Twit)", release: "Up Psy Down", label: "Sonic Loom", year: 2017,
+    url: "https://sonicloom.bandcamp.com/track/psychedelic-trance", platform: "Bandcamp", embed: { kind: "track", id: 4091147648 },
+  },
+  {
+    title: "My First Memory [151]", artist: "Frantic Noise vs. Will O' Wisp", release: "From Psycrowdelica With Love", label: "Psycrowdelica", year: 2014,
+    url: "https://psycrowdelica.bandcamp.com/track/my-first-memory-151", platform: "Bandcamp", embed: { kind: "track", id: 2536517793 },
+  },
+  {
+    title: "Goa Spirit", artist: "Frantic Noise", release: "Leisha", label: "Omveda Records", year: 2010,
+    url: "https://omvedarecords.bandcamp.com/track/frantic-noise-goa-spirit-2", platform: "Bandcamp", embed: { kind: "track", id: 1391243493 },
+  },
+  {
     title: "Conciencia Forest", artist: "Frantic Noise", release: "The Void: Disintegration", label: "Dark Prisma Records", year: 2008,
     url: "https://darkprisma.bandcamp.com/track/frantic-noise-conciencia-forest", platform: "Bandcamp", embed: { kind: "track", id: 526029524 },
   },
