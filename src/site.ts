@@ -14,6 +14,8 @@ export const pages = {
   courses: { title: "Courses & Webinars" },
   memberships: { title: "Monthly Memberships" },
   tutorials: { title: "Music Tutorials" },
+  "production-bible": { title: "Production Bible" },
+  "production-bible-reader": { title: "Read Production Bible" },
   calculator: { title: "BPM Calculator" },
   semitone: { title: "Semitone Calculator" },
 }

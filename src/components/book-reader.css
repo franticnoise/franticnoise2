@@ -1,0 +1,61 @@
+.book-reader { --reader-surface: #21182d; }
+.reader-header, .reader-contents, .reader-chapter {
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  background: var(--reader-surface);
+}
+.reader-header { display: grid; justify-items: start; gap: .9rem; padding: var(--panel-padding); margin-bottom: 1.25rem; }
+.reader-header h1 { font: 700 clamp(2.5rem, 7vw, 5rem)/1.04 var(--font-display); letter-spacing: -.055em; }
+.reader-header > p:not(.eyebrow) { color: var(--muted-foreground); }
+.reader-layout { display: grid; grid-template-columns: minmax(12rem, .34fr) minmax(0, 1fr); gap: 1.25rem; }
+.reader-contents { align-self: start; position: sticky; top: 6rem; max-height: calc(100dvh - 7rem); overflow: auto; padding: 1rem; }
+.reader-contents h2 { font: 700 1.2rem/1.3 var(--font-display); margin-bottom: .5rem; }
+.reader-contents a { display: block; padding: .35rem .3rem; border-radius: .35rem; }
+.reader-contents a:hover { background: var(--accent); text-decoration: underline; }
+.reader-contents, .reader-chapter { scroll-margin-top: 7rem; }
+.reader-text { display: grid; min-width: 0; gap: 1.25rem; }
+.reader-chapter { padding: var(--panel-padding); line-height: 1.7; overflow-wrap: anywhere; }
+.reader-chapter > * + * { margin-top: 1rem; }
+.reader-chapter h2, .reader-chapter h3, .reader-chapter h4 { font-family: var(--font-display); font-weight: 700; line-height: 1.2; }
+.reader-chapter h2 { font-size: clamp(1.65rem, 4vw, 2.5rem); }
+.reader-chapter h3 { font-size: 1.35rem; }
+.reader-chapter h4 { font-size: 1.07rem; }
+.reader-chapter a { color: var(--primary); text-decoration: underline; text-underline-offset: .2em; }
+.reader-chapter img { display: block; max-width: 100%; width: auto; height: auto; border-radius: .4rem; }
+.reader-chapter ul, .reader-chapter ol { padding-inline-start: 1.65rem; }
+.reader-chapter ul { list-style: disc; }
+.reader-chapter ol { list-style: decimal; }
+.reader-table { overflow-x: auto; }
+.reader-table table { width: 100%; border-collapse: collapse; }
+.reader-table :is(td, th) { border: 1px solid var(--border); padding: .4rem .65rem; }
+.reader-missing-image { color: var(--destructive); }
+.reader-return { font-size: .875rem; }
+
+@media (max-width: 50rem) {
+  .reader-layout { grid-template-columns: minmax(0, 1fr); }
+  .reader-contents { position: static; max-height: none; }
+}
+
+@media print {
+  @page { size: A4; margin: 17mm 19mm; }
+  :root:has(.book-reader) { color-scheme: light; }
+  body:has(.book-reader), body:has(.book-reader) .site-shell { background: #fff; color: #20332e; }
+  body:has(.book-reader) :is(.live-background, .site-header, .site-footer, .skip-link), .book-reader .reader-controls { display: none; }
+  body:has(.book-reader) :is(.site-shell, .site-main), .book-reader :is(.reader-layout, .reader-text) { width: auto; display: block; margin: 0; padding: 0; min-height: 0; }
+  .book-reader :is(.reader-header, .reader-contents, .reader-chapter) { color: inherit; background: none; padding: 0; margin: 0; border: 0; }
+  .book-reader .reader-header { display: block; padding-top: 48mm; }
+  .reader-header h1 { font-size: 46pt; margin: 8mm 0 4mm; }
+  .book-reader .reader-header p { color: inherit; }
+  .book-reader .reader-header [data-slot="badge"] { background: none; border-color: currentColor; color: inherit; }
+  .reader-contents, .reader-chapter { break-before: page; }
+  .reader-contents { position: static; max-height: none; overflow: visible; }
+  .reader-contents a { padding: 1.3mm 0; }
+  .reader-chapter { font-size: 11pt; line-height: 1.5; }
+  .reader-chapter h2 { font-size: 26pt; }
+  .reader-chapter :is(h2, h3, h4) { break-after: avoid; }
+  .reader-chapter p { orphans: 3; widows: 3; }
+  .reader-chapter img { max-height: 112mm; object-fit: contain; break-inside: avoid; }
+  .reader-chapter p:has(> img:first-child), .reader-table { break-inside: avoid; }
+  .reader-chapter a { color: #215747; }
+  .reader-table :is(td, th) { border-color: #abb9b2; }
+}

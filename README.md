@@ -16,3 +16,19 @@ npm run dev
 The site uses shadcn/ui components in `src/components/ui` and its theme in `src/index.css`. The existing `?page=...` and `?page=presets&type=...` URLs still work. Sections now render on the page itself; only third-party media players use iframes. The old landing page's newsletter form was not carried over because it had no working subscription service.
 
 Music Tutorials keeps a direct YouTube link for each video. Browsers without the media codecs required by the embeds (such as the VS Code preview on some platforms) show thumbnails instead.
+
+## Production Bible
+
+The book page is at `/?page=production-bible` under **Production**. The [manuscript](./src/content/production-bible.md) and its [illustrations](./src/content/production-bible-images/) are the source for both the online reader and the downloadable PDF. Use `##` for chapter headings and `###` and below for headings within a chapter. Reference figures using relative paths such as `./production-bible-images/costa-rica-2008.jpg`.
+
+The reader uses the current manuscript at build time. After editing, regenerate the [downloadable PDF](./src/assets/production-bible.pdf), then rebuild the site:
+
+```sh
+npx playwright install chromium # one-time setup
+npm run book:pdf
+npm run build
+```
+
+If Chrome is already installed, `BOOK_PDF_BROWSER=chrome npm run book:pdf` can use it instead. The PDF export uses the reader’s print layout; the site build does not need a browser. The original workshop PDF and older previews are archival, not sources for new exports.
+
+The hardcover is an announcement only; add a real checkout link to [the book page component](./src/components/production-bible.tsx) when orders open.

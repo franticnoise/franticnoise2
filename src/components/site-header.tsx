@@ -13,7 +13,7 @@ import { pageLink, pages, storeUrl, type Page } from "@/site"
 
 const music = ["bandcamp", "videos", "soundcloud"] as const
 const production = [
-  "instrumentracks", "libraries", "templates", "maxforlive", "courses",
+  "production-bible", "instrumentracks", "libraries", "templates", "maxforlive", "courses",
   "memberships", "tutorials", "calculator", "semitone",
 ] as const
 const socials = [
@@ -90,7 +90,7 @@ export function SiteHeader({ page, focusContent }: { page: Page | null; focusCon
               <SlidersHorizontal className="nav-icon" aria-hidden="true" /> Presets
             </Link>
           </Button>
-          <SectionMenu label="Production" icon={Wrench} links={production} page={page} focusContent={focusContent} />
+          <SectionMenu label="Production" icon={Wrench} links={production} page={page === "production-bible-reader" ? "production-bible" : page} focusContent={focusContent} />
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
               <Button variant="ghost" className="nav-control">
