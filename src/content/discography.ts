@@ -1,0 +1,92 @@
+type Credit = {
+  title: string
+  artist: string
+  release?: string
+  label: string
+  year: number
+  url: string
+} & (
+  | { platform: "Bandcamp"; embed: { kind: "album" | "track"; id: number } }
+  | { platform: "Apple Music" | "MusicBrainz" | "SoundCloud"; embed?: never }
+)
+
+export const compilationCredits: readonly Credit[] = [
+  {
+    title: "Voices", artist: "Frantic Noise", release: "Unknown Dosage", label: "Namo Records", year: 2026,
+    url: "https://namorecords.bandcamp.com/track/frantic-noise-voices", platform: "Bandcamp", embed: { kind: "track", id: 2535022231 },
+  },
+  {
+    title: "Insomnia", artist: "Frantic Noise", release: "Unknown Dosage", label: "Namo Records", year: 2026,
+    url: "https://namorecords.bandcamp.com/track/frantic-noise-insomnia", platform: "Bandcamp", embed: { kind: "track", id: 3311133779 },
+  },
+  {
+    title: "Conciencia Forest", artist: "Frantic Noise", release: "The Void: Disintegration", label: "Dark Prisma Records", year: 2008,
+    url: "https://darkprisma.bandcamp.com/track/frantic-noise-conciencia-forest", platform: "Bandcamp", embed: { kind: "track", id: 526029524 },
+  },
+  {
+    title: "Blues Brothers (Twist Remix)", artist: "Frantic Noise", release: "Amalgama", label: "Dark Prisma Records", year: 2005,
+    url: "https://music.apple.com/us/album/amalgama/260058207", platform: "Apple Music",
+  },
+  {
+    title: "Balada Hardtrance", artist: "Frantic Noise & Pragmatix", release: "Amalgama", label: "Dark Prisma Records", year: 2005,
+    url: "https://music.apple.com/us/album/amalgama/260058207", platform: "Apple Music",
+  },
+]
+
+export const projectCredits: readonly { name: string; credits: readonly Credit[] }[] = [
+  {
+    name: "Megalopsy",
+    credits: [
+      {
+        title: "The Abstract Machine", artist: "Megalopsy", label: "Trishula Records", year: 2005,
+        url: "https://megalopsy.bandcamp.com/album/the-abstract-machine", platform: "Bandcamp", embed: { kind: "album", id: 2374128084 },
+      },
+      {
+        title: "Zactltopsitl", artist: "Megalopsy", release: "Ignis Fatuus", label: "Trishula Records", year: 2004,
+        url: "https://beatspace-trishula.bandcamp.com/track/megalopsy-zactltopsitl", platform: "Bandcamp", embed: { kind: "track", id: 1638561675 },
+      },
+      {
+        title: "Zalig", artist: "Megalopsy", release: "On The Right Path", label: "Psylife Records", year: 2007,
+        url: "https://psylife.bandcamp.com/track/zalig", platform: "Bandcamp", embed: { kind: "track", id: 3076396806 },
+      },
+      {
+        title: "Derrames", artist: "Megalopsy", release: "Forest Frequencies", label: "Lost Theory Records", year: 2009,
+        url: "https://losttheoryrecords.bandcamp.com/track/megalopsy-derrames", platform: "Bandcamp", embed: { kind: "track", id: 1909535001 },
+      },
+      {
+        title: "Der Verloren Ziel (2007 Oldschool Mix)", artist: "Megalopsy", release: "Sanaton Audio Trips #6", label: "Sanaton Records", year: 2012,
+        url: "https://musicbrainz.org/release/6081725e-c50b-4cf3-be67-a0851f3f8c06", platform: "MusicBrainz",
+      },
+    ],
+  },
+  {
+    name: "Fractal Gauchos",
+    credits: [
+      {
+        title: "Tanetsveta", artist: "Psykovsky, Kashyyyk & Fractal Gauchos", release: "Tanetsveta", label: "Tantrumm Records", year: 2010,
+        url: "https://soundcloud.com/fractalgauchos/psykovsky-kashyyyk-and-fractal", platform: "SoundCloud",
+      },
+      {
+        title: "El Fua 158", artist: "Fractal Gauchos & Arcek", release: "Traversable Wormholes", label: "Fractal Nebula Records", year: 2017,
+        url: "https://fractalnebularecords.bandcamp.com/track/fractal-gauchos-vs-arcek-el-fua-158", platform: "Bandcamp", embed: { kind: "track", id: 1700980954 },
+      },
+      {
+        title: "The Southcoast Drifters", artist: "Quantum Mechanica & Fractal Gauchos", release: "T.R.A", label: "Dark Prisma Records", year: 2019,
+        url: "https://beatspacedarkprisma.bandcamp.com/track/the-southcoast-drifters", platform: "Bandcamp", embed: { kind: "track", id: 154967772 },
+      },
+    ],
+  },
+  {
+    name: "Marauders",
+    credits: [
+      {
+        title: "OMG", artist: "Marauders & Audiopathik", release: "Star Beings 2", label: "Pleiadian Records", year: 2020,
+        url: "https://pleiadianrecords.bandcamp.com/track/omg", platform: "Bandcamp", embed: { kind: "track", id: 1041509840 },
+      },
+      {
+        title: "8 Thoughts Into Music", artist: "Marauders", release: "Unknown Dosage", label: "Namo Records", year: 2026,
+        url: "https://namorecords.bandcamp.com/track/marauders-8-thoughts-into-music", platform: "Bandcamp", embed: { kind: "track", id: 2581852156 },
+      },
+    ],
+  },
+]

@@ -8,11 +8,17 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardHeader } from "@/components/ui/card"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
+import { compilationCredits, projectCredits } from "@/content/discography"
 import { pageLink, pages, releaseUrl, storeUrl } from "@/site"
 
 function MediaFrame({ src, title, className }: { src: string; title: string; className: string }) {
   return <iframe src={src} title={title} className={className} loading="lazy"
     allow="autoplay; encrypted-media; picture-in-picture" allowFullScreen />
+}
+
+function bandcampPlayer(kind: "album" | "track", id: number, compact = false) {
+  const layout = compact ? "size=small/bgcol=333333/linkcol=fe7eaf/artwork=none" : "size=large/bgcol=333333/linkcol=fe7eaf/minimal=true"
+  return `https://bandcamp.com/EmbeddedPlayer/${kind}=${id}/${layout}/transparent=true/`
 }
 
 export function Home() {
@@ -37,7 +43,7 @@ export function Home() {
               <Link to={pageLink("bandcamp")}>More releases <ArrowRight aria-hidden="true" /></Link>
             </Button>
           </div>
-          <MediaFrame src="https://bandcamp.com/EmbeddedPlayer/album=91420019/size=small/bgcol=333333/linkcol=fe7eaf/artwork=none/transparent=true/"
+          <MediaFrame src={bandcampPlayer("album", 91420019, true)}
             title="Play Ruminative on Bandcamp" className="release-player" />
         </CardContent>
         <a className="hero-art" href={releaseUrl} aria-label="Ruminative EP on Bandcamp">
@@ -60,13 +66,74 @@ export function Home() {
   )
 }
 
+const albumIds = [91420019, 661838934, 2748225599, 1953394912, 3528784085, 37931158, 604197700, 1031489454]
+
+function CreditList({ credits }: { credits: typeof compilationCredits }) {
+  return (
+    <ul className="release-credits">
+      {credits.map(({ title, artist, release, label, year, url, platform, embed }) => (
+        <li className="release-credit" key={title}>
+          <strong>{title}</strong>
+          <p>{artist}</p>
+          <p>{release && <><cite>{release}</cite> · </>}{label} · {year}</p>
+          {embed && (
+            <MediaFrame src={bandcampPlayer(embed.kind, embed.id, true)} title={`Play ${title} by ${artist} on Bandcamp`}
+              className="release-player" />
+          )}
+          <a className="inline-link" href={url} aria-label={`${title} on ${platform}`}>
+            {platform} <ArrowUpRight aria-hidden="true" />
+          </a>
+        </li>
+      ))}
+    </ul>
+  )
+}
+
+function Discography() {
+  return (
+    <Card className="section-panel">
+      <CardHeader className="section-heading">
+        <p className="eyebrow"><AudioLines aria-hidden="true" /> Music</p>
+        <h1>{pages.bandcamp.title}</h1>
+        <p className="section-description">
+          Explore albums, selected compilation tracks, and other projects. Find more on{" "}
+          <a href="https://www.discogs.com/es/artist/394081-Frantic-Noise">Discogs</a> and{" "}
+          <a href="https://open.spotify.com/artist/3HH7JaVMNY6xpoL3hriQeI">Spotify</a>.
+        </p>
+        <nav className="release-nav" aria-label="Released music sections">
+          <a className="inline-link" href="#release-albums">Albums &amp; EPs</a>
+          <a className="inline-link" href="#release-compilations">Compilation tracks</a>
+          <a className="inline-link" href="#release-projects">Other projects</a>
+        </nav>
+      </CardHeader>
+      <CardContent className="release-sections">
+        <section id="release-albums" aria-labelledby="release-albums-title">
+          <h2 id="release-albums-title">Albums &amp; EPs</h2>
+          <div className="media-grid album-grid">
+            {albumIds.map((id, index) => (
+              <MediaFrame key={id} src={bandcampPlayer("album", id)} title={`Released Music ${index + 1}`} className="album-player" />
+            ))}
+          </div>
+        </section>
+        <section id="release-compilations" aria-labelledby="release-compilations-title">
+          <h2 id="release-compilations-title">Frantic Noise on compilations</h2>
+          <CreditList credits={compilationCredits} />
+        </section>
+        <section id="release-projects" aria-labelledby="release-projects-title">
+          <h2 id="release-projects-title">Other projects</h2>
+          {projectCredits.map(({ name, credits }) => (
+            <div className="release-project" key={name}>
+              <h3>{name}</h3>
+              <CreditList credits={credits} />
+            </div>
+          ))}
+        </section>
+      </CardContent>
+    </Card>
+  )
+}
+
 const media = {
-  bandcamp: {
-    ids: [91420019, 661838934, 2748225599, 1953394912, 3528784085, 37931158, 604197700, 1031489454],
-    description: <>Explore the discography, or find more on <a href="https://www.discogs.com/es/artist/394081-Frantic-Noise">Discogs</a> and <a href="https://open.spotify.com/artist/3HH7JaVMNY6xpoL3hriQeI">Spotify</a>.</>,
-    url: (id: number) => `https://bandcamp.com/EmbeddedPlayer/album=${id}/size=large/bgcol=333333/linkcol=fe7eaf/minimal=true/transparent=true/`,
-    frame: "album-player",
-  },
   videos: {
     ids: ["2kRfHfbx1dM", "vSIs9DxuEzE", "NzxsqsU5x_4", "_rnSHTN0nRo"],
     description: <>Live sets and party footage. See more on <a href="https://www.youtube.com/z1priano">YouTube</a>.</>,
@@ -134,13 +201,13 @@ function Tutorials() {
   )
 }
 
-export type MediaPage = keyof typeof media | "tutorials"
+export type MediaPage = keyof typeof media | "bandcamp" | "tutorials"
 export function isMediaPage(page: string): page is MediaPage {
-  return page === "tutorials" || Object.hasOwn(media, page)
+  return page === "bandcamp" || page === "tutorials" || Object.hasOwn(media, page)
 }
 
 function mediaItems(page: keyof typeof media) {
-  if (page === "bandcamp" || page === "soundcloud") {
+  if (page === "soundcloud") {
     const { ids, url } = media[page]
     return ids.map(url)
   }
@@ -150,6 +217,7 @@ function mediaItems(page: keyof typeof media) {
 
 export function MediaGallery({ page }: { page: MediaPage }) {
   if (page === "tutorials") return <Tutorials />
+  if (page === "bandcamp") return <Discography />
   const { description, frame } = media[page]
   return (
     <Card className="section-panel">
@@ -158,7 +226,7 @@ export function MediaGallery({ page }: { page: MediaPage }) {
         <h1>{pages[page].title}</h1>
         <p className="section-description">{description}</p>
       </CardHeader>
-      <CardContent className={`media-grid ${frame === "album-player" ? "album-grid" : ""}`}>
+      <CardContent className="media-grid">
         {mediaItems(page).map((src, index) => (
           <MediaFrame key={src} src={src} title={`${pages[page].title} ${index + 1}`} className={frame} />
         ))}

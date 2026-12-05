@@ -17,6 +17,8 @@ The site uses shadcn/ui components in `src/components/ui` and its theme in `src/
 
 Music Tutorials keeps a direct YouTube link for each video. Browsers without the media codecs required by the embeds (such as the VS Code preview on some platforms) show thumbnails instead.
 
+Released Music (`/?page=bandcamp`) keeps the existing album grid and lists selected compilation tracks and projects from [the discography data](./src/content/discography.ts). Use a track-specific Bandcamp ID for compilation appearances, and include a direct listening or credit link when no Bandcamp player is available.
+
 ## Production Bible
 
 The book page is at `/?page=production-bible` under **Production**. The [manuscript](./src/content/production-bible.md) and its [illustrations](./src/content/production-bible-images/) are the source for both the online reader and the downloadable PDF. Use `##` for chapter headings and `###` and below for headings within a chapter. Reference figures using relative paths such as `./production-bible-images/costa-rica-2008.jpg`.
