@@ -17,7 +17,7 @@ The site uses shadcn/ui components in `src/components/ui` and its theme in `src/
 
 Music Tutorials keeps a direct YouTube link for each video. Browsers without the media codecs required by the embeds (such as the VS Code preview on some platforms) show thumbnails instead.
 
-Released Music (`/?page=bandcamp`) keeps the existing album grid and lists selected tracks, collaborations, and other projects from [the discography data](./src/content/discography.ts). Use a track-specific Bandcamp ID for compilation appearances, remixes, and features, and include a direct listening or credit link when no Bandcamp player is available.
+Released Music (`/?page=bandcamp`) keeps the existing album grid and lists selected tracks, collaborations, and other projects from [the discography data](./src/content/discography.ts). The players in credit cards use Bandcamp's compact cover thumbnails. Use a track-specific Bandcamp ID for compilation appearances, remixes, and features, and include a direct listening or credit link when no Bandcamp player is available.
 
 ## Production Bible
 

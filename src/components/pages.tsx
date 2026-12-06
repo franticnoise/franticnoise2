@@ -16,9 +16,10 @@ function MediaFrame({ src, title, className }: { src: string; title: string; cla
     allow="autoplay; encrypted-media; picture-in-picture" allowFullScreen />
 }
 
-function bandcampPlayer(kind: "album" | "track", id: number, compact = false) {
-  const layout = compact ? "size=small/bgcol=333333/linkcol=fe7eaf/artwork=none" : "size=large/bgcol=333333/linkcol=fe7eaf/minimal=true"
-  return `https://bandcamp.com/EmbeddedPlayer/${kind}=${id}/${layout}/transparent=true/`
+function bandcampPlayer(kind: "album" | "track", id: number, layout: "large" | "compact" | "thumbnail" = "large") {
+  const size = layout === "large" ? "large" : "small"
+  const artwork = layout === "large" ? "minimal=true" : `artwork=${layout === "thumbnail" ? "small" : "none"}`
+  return `https://bandcamp.com/EmbeddedPlayer/${kind}=${id}/size=${size}/bgcol=333333/linkcol=fe7eaf/${artwork}/transparent=true/`
 }
 
 export function Home() {
@@ -43,7 +44,7 @@ export function Home() {
               <Link to={pageLink("bandcamp")}>More releases <ArrowRight aria-hidden="true" /></Link>
             </Button>
           </div>
-          <MediaFrame src={bandcampPlayer("album", 91420019, true)}
+          <MediaFrame src={bandcampPlayer("album", 91420019, "compact")}
             title="Play Ruminative on Bandcamp" className="release-player" />
         </CardContent>
         <a className="hero-art" href={releaseUrl} aria-label="Ruminative EP on Bandcamp">
@@ -79,7 +80,7 @@ function CreditList({ credits }: { credits: typeof franticNoiseTrackCredits }) {
             {release && <><cite>{release}</cite> · </>}{label} · {year}
           </p>
           {embed && (
-            <MediaFrame src={bandcampPlayer(embed.kind, embed.id, true)} title={`Play ${title} by ${artist} on Bandcamp`}
+            <MediaFrame src={bandcampPlayer(embed.kind, embed.id, "thumbnail")} title={`Play ${title} by ${artist} on Bandcamp`}
               className="release-player" />
           )}
           <a className="inline-link" href={url} aria-label={`${title} on ${platform}`}>
