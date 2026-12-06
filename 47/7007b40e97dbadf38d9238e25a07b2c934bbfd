@@ -1,0 +1,21 @@
+README.md
+  s_2f40b4186678cc::t_c8f0406c923e1e 20
+src/components/pages.tsx
+  s_2f40b4186678cc::t_c8f0406c923e1e 21-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "477007b40e97dbadf38d9238e25a07b2c934bbfd",
+  "prompts": {},
+  "sessions": {
+    "s_2f40b4186678cc": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "2000f78f-8fee-412f-a743-7654b41efb26",
+        "model": "unknown"
+      },
+      "human_author": "Matias Benamo <mbenamo+cisco@cisco.com>"
+    }
+  }
+}
