@@ -15,6 +15,8 @@ npm run dev
 
 The site uses shadcn/ui components in `src/components/ui` and its theme in `src/index.css`. The existing `?page=...` and `?page=presets&type=...` URLs still work. Sections now render on the page itself; only third-party media players use iframes. The old landing page's newsletter form was not carried over because it had no working subscription service.
 
+The site header uses the [Frantic Noise logo](./img/newlogoFrantic.png).
+
 Catalog cards use the `title` in [the Gumroad catalog data](./src/gumroad.json). When adding a product, use its display name and make sure the artwork and Gumroad code match that listing.
 
 Music Tutorials keeps a direct YouTube link for each video. Browsers without the media codecs required by the embeds (such as the VS Code preview on some platforms) show thumbnails instead.

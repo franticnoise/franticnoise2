@@ -1,7 +1,7 @@
 import { useRef } from "react"
 import { ArrowUpRight, AudioLines, ChevronDown, Globe2, SlidersHorizontal, Wrench } from "lucide-react"
 import { Link } from "react-router-dom"
-import logo from "../../img/FRANTIC-NOISE-LOGO.png"
+import logo from "../../img/newlogoFrantic.png"
 import { Button } from "@/components/ui/button"
 import {
   DropdownMenu,
@@ -71,7 +71,7 @@ export function SiteHeader({ page, focusContent }: { page: Page | null; focusCon
     <header className="site-header">
       <div className="site-width header-layout">
         <Link className="brand" to={pageLink("landing")} aria-label="Frantic Noise home">
-          <img src={logo} alt="" width="639" height="432" />
+          <img src={logo} alt="" width="572" height="572" />
           <span>
             <strong>Frantic Noise</strong>
             <small>Music / Sound design</small>
