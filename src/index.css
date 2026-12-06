@@ -210,7 +210,7 @@ body {
   padding: var(--panel-padding);
 }
 .store-panel > img { width: 100%; height: auto; }
-.store-copy h2, .catalog-demo h2 {
+.store-copy h2, .app-panel h2, .catalog-demo h2 {
   font: 700 clamp(1.5rem, 3vw, 2.5rem)/1.15 var(--font-display);
   letter-spacing: -.035em;
 }

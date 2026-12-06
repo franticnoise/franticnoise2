@@ -1,5 +1,6 @@
 export const storeUrl = "https://franticnoise.gumroad.com"
 export const releaseUrl = "https://pleiadianrecords.bandcamp.com/album/ruminative"
+export const fidgetSpinnaUrl = "https://fidget-spinna.vercel.app/"
 
 export const pages = {
   landing: { title: "Home" },

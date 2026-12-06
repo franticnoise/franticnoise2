@@ -17,6 +17,8 @@ The site uses shadcn/ui components in `src/components/ui` and its theme in `src/
 
 The site header uses the [Frantic Noise logo](./img/newlogoFrantic.png).
 
+[Fidget Spinna](https://fidget-spinna.vercel.app/) launches directly from the homepage and Production menu. It runs on its own site, not inside an embed.
+
 Catalog cards use the `title` in [the Gumroad catalog data](./src/gumroad.json). When adding a product, use its display name and make sure the artwork and Gumroad code match that listing.
 
 Music Tutorials keeps a direct YouTube link for each video. Browsers without the media codecs required by the embeds (such as the VS Code preview on some platforms) show thumbnails instead.

@@ -9,7 +9,7 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu"
-import { pageLink, pages, storeUrl, type Page } from "@/site"
+import { fidgetSpinnaUrl, pageLink, pages, storeUrl, type Page } from "@/site"
 
 const music = ["bandcamp", "videos", "soundcloud"] as const
 const production = [
@@ -26,11 +26,12 @@ const socials = [
 ] as const
 
 function SectionMenu({
-  label, icon: Icon, links, page, focusContent,
+  label, icon: Icon, links, externalLink, page, focusContent,
 }: {
   label: string
   icon: typeof AudioLines
   links: readonly Page[]
+  externalLink?: { label: string; href: string }
   page: Page | null
   focusContent: () => void
 }) {
@@ -61,6 +62,11 @@ function SectionMenu({
             </Link>
           </DropdownMenuItem>
         ))}
+        {externalLink && (
+          <DropdownMenuItem asChild>
+            <a href={externalLink.href}>{externalLink.label}<ArrowUpRight className="ml-auto" aria-hidden="true" /></a>
+          </DropdownMenuItem>
+        )}
       </DropdownMenuContent>
     </DropdownMenu>
   )
@@ -90,7 +96,9 @@ export function SiteHeader({ page, focusContent }: { page: Page | null; focusCon
               <SlidersHorizontal className="nav-icon" aria-hidden="true" /> Presets
             </Link>
           </Button>
-          <SectionMenu label="Production" icon={Wrench} links={production} page={page === "production-bible-reader" ? "production-bible" : page} focusContent={focusContent} />
+          <SectionMenu label="Production" icon={Wrench} links={production}
+            externalLink={{ label: "Fidget Spinna", href: fidgetSpinnaUrl }}
+            page={page === "production-bible-reader" ? "production-bible" : page} focusContent={focusContent} />
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
               <Button variant="ghost" className="nav-control">

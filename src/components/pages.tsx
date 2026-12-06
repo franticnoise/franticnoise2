@@ -1,6 +1,6 @@
 import { useId, useState, type FormEvent, type ReactNode } from "react"
 import { Link } from "react-router-dom"
-import { ArrowRight, ArrowUpRight, AudioLines, Calculator, Minus, PackageOpen, Plus } from "lucide-react"
+import { ArrowRight, ArrowUpRight, AudioLines, Calculator, Gamepad2, Minus, PackageOpen, Plus } from "lucide-react"
 import releaseArt from "../../img/a1070211540_10.jpg"
 import storeArt from "../../img/gumroadlading.png"
 import { Badge } from "@/components/ui/badge"
@@ -9,7 +9,7 @@ import { Card, CardContent, CardHeader } from "@/components/ui/card"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { franticNoiseTrackCredits, projectCredits } from "@/content/discography"
-import { pageLink, pages, releaseUrl, storeUrl } from "@/site"
+import { fidgetSpinnaUrl, pageLink, pages, releaseUrl, storeUrl } from "@/site"
 
 function MediaFrame({ src, title, className }: { src: string; title: string; className: string }) {
   return <iframe src={src} title={title} className={className} loading="lazy"
@@ -51,6 +51,18 @@ export function Home() {
         <a className="hero-art" href={releaseUrl} aria-label="Ruminative EP on Bandcamp">
           <img src={releaseArt} width="1200" height="1200" fetchPriority="high" alt="Cover art for the Ruminative EP" />
         </a>
+      </Card>
+      <Card className="section-panel app-panel">
+        <CardHeader className="section-heading">
+          <p className="eyebrow"><Gamepad2 aria-hidden="true" /> Playable synth</p>
+          <h2>Fidget Spinna</h2>
+          <p className="section-description">A fidget spinner you can play. Spin it to drive a synth arpeggio, then hold the center and drag up or down to change key.</p>
+          <div>
+            <Button asChild>
+              <a href={fidgetSpinnaUrl}>Play Fidget Spinna <ArrowUpRight aria-hidden="true" /></a>
+            </Button>
+          </div>
+        </CardHeader>
       </Card>
       <Card className="store-panel">
         <CardContent className="store-copy">
