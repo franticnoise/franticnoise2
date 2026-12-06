@@ -126,7 +126,7 @@ function Discography() {
         <section id="release-projects" aria-labelledby="release-projects-title">
           <h2 id="release-projects-title">Other projects</h2>
           <p className="section-description release-project-names">{projectCredits.map(({ name }) => name).join(" · ")}</p>
-          <CreditList credits={projectCredits.flatMap(({ credits }) => credits)} />
+          <CreditList credits={projectCredits.flatMap(({ credits }) => credits).sort((a, b) => b.year - a.year)} />
         </section>
       </CardContent>
     </Card>

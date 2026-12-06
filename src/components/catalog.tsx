@@ -31,18 +31,6 @@ export function isCatalogPage(page: string): page is CatalogPage {
   return Object.hasOwn(categories, page)
 }
 
-const titles: Record<string, string> = {
-  unbleachedvol1: "Unbleached Vol. 1",
-  epicultravol2: "Epic Ultra Vol. 2",
-  epicultravol1: "Epic Ultra Vol. 1",
-  kicksvol2: "Kicks Vol. 2",
-  HITECHSNARESTOOLKIT: "Hi-Tech Snares Toolkit",
-  FMGigaSynth: "FM Giga Synth",
-  xAmTU: "Gold Membership",
-  HMMSm: "Silver Membership",
-  RACKEDUP: "Racked Up",
-}
-
 const extras = {
   instrumentracks: { image: abletonRacks, title: "Instrument racks in Ableton Live" },
   maxforlive: { image: maxForLiveArtwork, title: "Max for Live devices" },
@@ -63,13 +51,7 @@ export function Catalog({ page, filter }: { page: CatalogPage; filter: string | 
   const selected = synths.find(([key]) => key === requested)?.[0] ?? "ALL"
   const items = data.gumroad.filter((item) => item.cat === category)
   const extra = page in extras ? extras[page as keyof typeof extras] : undefined
-  const products = items
-    .map((item, index) => {
-      const synth = synths.find(([key]) => key === item.synth)?.[1]
-      const productName = titles[item.code] ?? (synth ? `${synth} bank ${items.slice(0, index + 1).filter(({ synth }) => synth === item.synth).length}` : `Pack ${index + 1}`)
-      return { item, productName, synth }
-    })
-    .filter(({ item }) => !isPresets || selected === "ALL" || item.synth === selected)
+  const products = items.filter((item) => !isPresets || selected === "ALL" || item.synth === selected)
   const selectedLabel = synths.find(([key]) => key === selected)?.[1]
 
   return (
@@ -104,28 +86,31 @@ export function Catalog({ page, filter }: { page: CatalogPage; filter: string | 
         )}
         <p className="result-count" role="status">{products.length} {isPresets ? "preset banks" : "products"}{selectedLabel && isPresets ? ` for ${selectedLabel}` : ""}</p>
         <div className="catalog-grid">
-          {products.map(({ item, productName, synth }, index) => (
-            <Card key={item.img} className="product-card">
-              <img
-                src={packImages[`../../img/${item.img}`]}
-                alt={`${productName} product artwork`}
-                loading={index < 3 ? "eager" : "lazy"}
-                decoding="async"
-                className="product-art"
-              />
-              <CardContent className="product-details">
-                {synth && <Badge variant="secondary">{synth}</Badge>}
-                <h2>{productName}</h2>
-              </CardContent>
-              <CardFooter className="product-footer">
-                <Button variant="outline" className="product-action" asChild>
-                  <a href={`${storeUrl}/l/${item.code}`} aria-label={`View ${productName} on Gumroad`}>
-                    View on Gumroad <ArrowUpRight aria-hidden="true" />
-                  </a>
-                </Button>
-              </CardFooter>
-            </Card>
-          ))}
+          {products.map(({ img, code, title, synth: synthKey }, index) => {
+            const synth = synths.find(([key]) => key === synthKey)?.[1]
+            return (
+              <Card key={img} className="product-card">
+                <img
+                  src={packImages[`../../img/${img}`]}
+                  alt={`${title} product artwork`}
+                  loading={index < 3 ? "eager" : "lazy"}
+                  decoding="async"
+                  className="product-art"
+                />
+                <CardContent className="product-details">
+                  {synth && <Badge variant="secondary">{synth}</Badge>}
+                  <h2>{title}</h2>
+                </CardContent>
+                <CardFooter className="product-footer">
+                  <Button variant="outline" className="product-action" asChild>
+                    <a href={`${storeUrl}/l/${code}`} aria-label={`View ${title} on Gumroad`}>
+                      View on Gumroad <ArrowUpRight aria-hidden="true" />
+                    </a>
+                  </Button>
+                </CardFooter>
+              </Card>
+            )
+          })}
         </div>
         {page === "libraries" && (
           <div className="catalog-demo">
