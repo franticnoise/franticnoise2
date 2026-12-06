@@ -125,12 +125,8 @@ function Discography() {
         </section>
         <section id="release-projects" aria-labelledby="release-projects-title">
           <h2 id="release-projects-title">Other projects</h2>
-          {projectCredits.map(({ name, credits }) => (
-            <div className="release-project" key={name}>
-              <h3>{name}</h3>
-              <CreditList credits={credits} />
-            </div>
-          ))}
+          <p className="section-description release-project-names">{projectCredits.map(({ name }) => name).join(" · ")}</p>
+          <CreditList credits={projectCredits.flatMap(({ credits }) => credits)} />
         </section>
       </CardContent>
     </Card>

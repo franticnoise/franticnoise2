@@ -17,7 +17,7 @@ The site uses shadcn/ui components in `src/components/ui` and its theme in `src/
 
 Music Tutorials keeps a direct YouTube link for each video. Browsers without the media codecs required by the embeds (such as the VS Code preview on some platforms) show thumbnails instead.
 
-Released Music (`/?page=bandcamp`) keeps the existing album grid and lists selected tracks, collaborations, and other projects from [the discography data](./src/content/discography.ts). Credit cards use Bandcamp's default small player for 40px cover thumbnails; omit the `artwork` parameter for this layout. Use a track-specific Bandcamp ID for compilation appearances, remixes, and features, and include a direct listening or credit link when no Bandcamp player is available.
+Released Music (`/?page=bandcamp`) keeps the existing album grid and lists selected tracks and collaborations from [the discography data](./src/content/discography.ts). The **Other projects** section shows Megalopsy, Fractal Gauchos, and Marauders in one shared grid. Credit cards use Bandcamp's default small player for 40px cover thumbnails; omit the `artwork` parameter for this layout. Use a track-specific Bandcamp ID for compilation appearances, remixes, and features, and include a direct listening or credit link when no Bandcamp player is available.
 
 ## Production Bible
 
