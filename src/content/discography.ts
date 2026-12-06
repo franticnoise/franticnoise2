@@ -24,11 +24,11 @@ export const franticNoiseTrackCredits: readonly Credit[] = [
     url: "https://pleiadianrecords.bandcamp.com/track/supernovae", platform: "Bandcamp", embed: { kind: "track", id: 1485817153 },
   },
   {
-    title: "Nasa V2 (163 BPM)", artist: "Frantic Noise", release: "Spirit Gust", label: "Lyserjunks Productions", year: 2021,
+    title: "Nasa V2", artist: "Frantic Noise", release: "Spirit Gust", label: "Lyserjunks Productions", year: 2021,
     url: "https://lyserjunksproductions.bandcamp.com/track/cd201-frantic-noise-nasa-v2-163-bpm", platform: "Bandcamp", embed: { kind: "track", id: 474379988 },
   },
   {
-    title: "People Are Strange (Frantic Noise Remix)", artist: "SEV", release: "Reborn", label: "Isotropic Sounds Records", year: 2021,
+    title: "People are Strange", artist: "SEV feat. Frantic Noise", release: "Reborn", label: "Isotropic Sounds Records", year: 2021,
     url: "https://isotropicsoundsrecords.bandcamp.com/track/people-are-strange-frantic-noise-rmx", platform: "Bandcamp", embed: { kind: "track", id: 959929481 },
   },
   {
@@ -40,11 +40,11 @@ export const franticNoiseTrackCredits: readonly Credit[] = [
     url: "https://pleiadianrecords.bandcamp.com/track/sidereal", platform: "Bandcamp", embed: { kind: "track", id: 1524054793 },
   },
   {
-    title: "Alien Devices (175 BPM)", artist: "Tyamat & Frantic Noise", release: "Cosmic Encounters I", label: "Tyamat", year: 2020,
+    title: "Alien Devices", artist: "Tyamat & Frantic Noise", release: "Cosmic Encounters I", label: "Tyamat", year: 2020,
     url: "https://tyamat.bandcamp.com/track/tyamat-frantic-noise-alien-devices-175-bpm", platform: "Bandcamp", embed: { kind: "track", id: 3982376202 },
   },
   {
-    title: "Cachorros do Mangue [174]", artist: "Kayros vs. Frantic Noise vs. Alpscore", release: "Milkshake Overdose", label: "Black Out Records", year: 2019,
+    title: "Cachorros do Mangue", artist: "Kayros vs. Frantic Noise vs. Alpscore", release: "Milkshake Overdose", label: "Black Out Records", year: 2019,
     url: "https://blackoutrec.bandcamp.com/track/cachorros-do-mangue-174", platform: "Bandcamp", embed: { kind: "track", id: 3767815889 },
   },
   {
@@ -60,7 +60,7 @@ export const franticNoiseTrackCredits: readonly Credit[] = [
     url: "https://freakrecords.bandcamp.com/track/forgotten-language", platform: "Bandcamp", embed: { kind: "track", id: 1257691047 },
   },
   {
-    title: "My First Memory [151]", artist: "Frantic Noise vs. Will O' Wisp", release: "From Psycrowdelica With Love", label: "Psycrowdelica", year: 2014,
+    title: "My First Memory", artist: "Frantic Noise vs. Will O' Wisp", release: "From Psycrowdelica With Love", label: "Psycrowdelica", year: 2014,
     url: "https://psycrowdelica.bandcamp.com/track/my-first-memory-151", platform: "Bandcamp", embed: { kind: "track", id: 2536517793 },
   },
   {
