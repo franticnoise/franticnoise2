@@ -9,7 +9,7 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu"
-import { fidgetSpinnaUrl, pageLink, pages, storeUrl, type Page } from "@/site"
+import { fidgetSpinnaUrl, pageLink, pages, spotifyArtistUrl, storeUrl, type Page } from "@/site"
 
 const music = ["bandcamp", "videos", "soundcloud"] as const
 const production = [
@@ -90,7 +90,9 @@ export function SiteHeader({ page, focusContent }: { page: Page | null; focusCon
           <Button variant="ghost" className="nav-control" asChild>
             <Link to={pageLink("landing")} aria-current={page === "landing" ? "page" : undefined}>Home</Link>
           </Button>
-          <SectionMenu label="Music" icon={AudioLines} links={music} page={page} focusContent={focusContent} />
+          <SectionMenu label="Music" icon={AudioLines} links={music}
+            externalLink={{ label: "Spotify", href: spotifyArtistUrl }}
+            page={page} focusContent={focusContent} />
           <Button variant="ghost" className="nav-control" asChild>
             <Link to={pageLink("presets")} aria-current={page === "presets" ? "page" : undefined}>
               <SlidersHorizontal className="nav-icon" aria-hidden="true" /> Presets

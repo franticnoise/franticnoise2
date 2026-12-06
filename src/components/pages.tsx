@@ -9,7 +9,7 @@ import { Card, CardContent, CardHeader } from "@/components/ui/card"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { franticNoiseTrackCredits, projectCredits } from "@/content/discography"
-import { fidgetSpinnaUrl, pageLink, pages, releaseUrl, storeUrl } from "@/site"
+import { fidgetSpinnaUrl, pageLink, pages, releaseUrl, spotifyArtistUrl, storeUrl } from "@/site"
 
 function MediaFrame({ src, title, className }: { src: string; title: string; className: string }) {
   return <iframe src={src} title={title} className={className} loading="lazy"
@@ -114,7 +114,7 @@ function Discography() {
         <p className="section-description">
           Explore albums, compilation tracks, collaborations, and other projects. Find more on{" "}
           <a href="https://www.discogs.com/es/artist/394081-Frantic-Noise">Discogs</a> and{" "}
-          <a href="https://open.spotify.com/artist/3HH7JaVMNY6xpoL3hriQeI">Spotify</a>.
+          <a href={spotifyArtistUrl}>Spotify</a>.
         </p>
         <nav className="release-nav" aria-label="Released music sections">
           <a className="inline-link" href="#release-albums">Albums &amp; EPs</a>
