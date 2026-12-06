@@ -18,8 +18,9 @@ function MediaFrame({ src, title, className }: { src: string; title: string; cla
 
 function bandcampPlayer(kind: "album" | "track", id: number, layout: "large" | "compact" | "thumbnail" = "large") {
   const size = layout === "large" ? "large" : "small"
-  const artwork = layout === "large" ? "minimal=true" : `artwork=${layout === "thumbnail" ? "small" : "none"}`
-  return `https://bandcamp.com/EmbeddedPlayer/${kind}=${id}/size=${size}/bgcol=333333/linkcol=fe7eaf/${artwork}/transparent=true/`
+  // The default small player shows a cover; artwork=small hides it at this size.
+  const options = layout === "large" ? "minimal=true/" : layout === "compact" ? "artwork=none/" : ""
+  return `https://bandcamp.com/EmbeddedPlayer/${kind}=${id}/size=${size}/bgcol=333333/linkcol=fe7eaf/${options}transparent=true/`
 }
 
 export function Home() {
