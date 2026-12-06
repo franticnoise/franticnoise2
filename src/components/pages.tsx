@@ -73,9 +73,11 @@ function CreditList({ credits }: { credits: typeof compilationCredits }) {
     <ul className="release-credits">
       {credits.map(({ title, artist, release, label, year, url, platform, embed }) => (
         <li className="release-credit" key={title}>
-          <strong>{title}</strong>
-          <p>{artist}</p>
-          <p>{release && <><cite>{release}</cite> · </>}{label} · {year}</p>
+          <strong title={title}>{title}</strong>
+          <p title={artist}>{artist}</p>
+          <p title={[release, label, year].filter(Boolean).join(" · ")}>
+            {release && <><cite>{release}</cite> · </>}{label} · {year}
+          </p>
           {embed && (
             <MediaFrame src={bandcampPlayer(embed.kind, embed.id, true)} title={`Play ${title} by ${artist} on Bandcamp`}
               className="release-player" />
