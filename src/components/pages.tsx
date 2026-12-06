@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardHeader } from "@/components/ui/card"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
-import { compilationCredits, projectCredits } from "@/content/discography"
+import { franticNoiseTrackCredits, projectCredits } from "@/content/discography"
 import { pageLink, pages, releaseUrl, storeUrl } from "@/site"
 
 function MediaFrame({ src, title, className }: { src: string; title: string; className: string }) {
@@ -68,7 +68,7 @@ export function Home() {
 
 const albumIds = [91420019, 661838934, 2748225599, 1953394912, 3528784085, 37931158, 604197700, 1031489454]
 
-function CreditList({ credits }: { credits: typeof compilationCredits }) {
+function CreditList({ credits }: { credits: typeof franticNoiseTrackCredits }) {
   return (
     <ul className="release-credits">
       {credits.map(({ title, artist, release, label, year, url, platform, embed }) => (
@@ -98,13 +98,13 @@ function Discography() {
         <p className="eyebrow"><AudioLines aria-hidden="true" /> Music</p>
         <h1>{pages.bandcamp.title}</h1>
         <p className="section-description">
-          Explore albums, selected compilation tracks, and other projects. Find more on{" "}
+          Explore albums, compilation tracks, collaborations, and other projects. Find more on{" "}
           <a href="https://www.discogs.com/es/artist/394081-Frantic-Noise">Discogs</a> and{" "}
           <a href="https://open.spotify.com/artist/3HH7JaVMNY6xpoL3hriQeI">Spotify</a>.
         </p>
         <nav className="release-nav" aria-label="Released music sections">
           <a className="inline-link" href="#release-albums">Albums &amp; EPs</a>
-          <a className="inline-link" href="#release-compilations">Compilation tracks</a>
+          <a className="inline-link" href="#release-compilations">Tracks &amp; collaborations</a>
           <a className="inline-link" href="#release-projects">Other projects</a>
         </nav>
       </CardHeader>
@@ -118,8 +118,8 @@ function Discography() {
           </div>
         </section>
         <section id="release-compilations" aria-labelledby="release-compilations-title">
-          <h2 id="release-compilations-title">Frantic Noise on compilations</h2>
-          <CreditList credits={compilationCredits} />
+          <h2 id="release-compilations-title">Frantic Noise tracks &amp; collaborations</h2>
+          <CreditList credits={franticNoiseTrackCredits} />
         </section>
         <section id="release-projects" aria-labelledby="release-projects-title">
           <h2 id="release-projects-title">Other projects</h2>

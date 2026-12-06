@@ -10,7 +10,7 @@ type Credit = {
   | { platform: "Apple Music" | "MusicBrainz" | "SoundCloud"; embed?: never }
 )
 
-export const compilationCredits: readonly Credit[] = [
+export const franticNoiseTrackCredits: readonly Credit[] = [
   {
     title: "Voices", artist: "Frantic Noise", release: "Unknown Dosage", label: "Namo Records", year: 2026,
     url: "https://namorecords.bandcamp.com/track/frantic-noise-voices", platform: "Bandcamp", embed: { kind: "track", id: 2535022231 },
@@ -24,12 +24,28 @@ export const compilationCredits: readonly Credit[] = [
     url: "https://pleiadianrecords.bandcamp.com/track/supernovae", platform: "Bandcamp", embed: { kind: "track", id: 1485817153 },
   },
   {
+    title: "Nasa V2 (163 BPM)", artist: "Frantic Noise", release: "Spirit Gust", label: "Lyserjunks Productions", year: 2021,
+    url: "https://lyserjunksproductions.bandcamp.com/track/cd201-frantic-noise-nasa-v2-163-bpm", platform: "Bandcamp", embed: { kind: "track", id: 474379988 },
+  },
+  {
+    title: "People Are Strange (Frantic Noise Remix)", artist: "SEV", release: "Reborn", label: "Isotropic Sounds Records", year: 2021,
+    url: "https://isotropicsoundsrecords.bandcamp.com/track/people-are-strange-frantic-noise-rmx", platform: "Bandcamp", embed: { kind: "track", id: 959929481 },
+  },
+  {
+    title: "Master Psykedelia", artist: "SEV feat. Frantic Noise", release: "Reborn", label: "Isotropic Sounds Records", year: 2021,
+    url: "https://isotropicsoundsrecords.bandcamp.com/track/master-psykedelia-feat-frantic-noise", platform: "Bandcamp", embed: { kind: "track", id: 544746429 },
+  },
+  {
     title: "Sidereal", artist: "Quantum Mechanica & Frantic Noise", release: "Star Beings 2", label: "Pleiadian Records", year: 2020,
     url: "https://pleiadianrecords.bandcamp.com/track/sidereal", platform: "Bandcamp", embed: { kind: "track", id: 1524054793 },
   },
   {
     title: "Alien Devices (175 BPM)", artist: "Tyamat & Frantic Noise", release: "Cosmic Encounters I", label: "Tyamat", year: 2020,
     url: "https://tyamat.bandcamp.com/track/tyamat-frantic-noise-alien-devices-175-bpm", platform: "Bandcamp", embed: { kind: "track", id: 3982376202 },
+  },
+  {
+    title: "Cachorros do Mangue [174]", artist: "Kayros vs. Frantic Noise vs. Alpscore", release: "Milkshake Overdose", label: "Black Out Records", year: 2019,
+    url: "https://blackoutrec.bandcamp.com/track/cachorros-do-mangue-174", platform: "Bandcamp", embed: { kind: "track", id: 3767815889 },
   },
   {
     title: "Golden Brown", artist: "Frantic Noise & The Pan Piper", release: "Lankavatara Sutra", label: "Atman Records", year: 2018,
@@ -40,6 +56,10 @@ export const compilationCredits: readonly Credit[] = [
     url: "https://sonicloom.bandcamp.com/track/psychedelic-trance", platform: "Bandcamp", embed: { kind: "track", id: 4091147648 },
   },
   {
+    title: "Forgotten Language", artist: "Frantic Noise", release: "Dinner for Freaks", label: "Freak Records", year: 2015,
+    url: "https://freakrecords.bandcamp.com/track/forgotten-language", platform: "Bandcamp", embed: { kind: "track", id: 1257691047 },
+  },
+  {
     title: "My First Memory [151]", artist: "Frantic Noise vs. Will O' Wisp", release: "From Psycrowdelica With Love", label: "Psycrowdelica", year: 2014,
     url: "https://psycrowdelica.bandcamp.com/track/my-first-memory-151", platform: "Bandcamp", embed: { kind: "track", id: 2536517793 },
   },
@@ -48,8 +68,20 @@ export const compilationCredits: readonly Credit[] = [
     url: "https://omvedarecords.bandcamp.com/track/frantic-noise-goa-spirit-2", platform: "Bandcamp", embed: { kind: "track", id: 1391243493 },
   },
   {
+    title: "The Premise of the Show", artist: "Frantic Noise", release: "Never Ends", label: "Kamino Records", year: 2009,
+    url: "https://franticnoise.bandcamp.com/track/the-premise-of-the-show", platform: "Bandcamp", embed: { kind: "track", id: 2187942622 },
+  },
+  {
+    title: "Melting Pot", artist: "Karash & Frantic Noise", release: "Remedy", label: "Urban Antidote Records", year: 2009,
+    url: "https://urbanantidoterecords.bandcamp.com/track/karash-frantic-noise-melting-pot", platform: "Bandcamp", embed: { kind: "track", id: 1212706440 },
+  },
+  {
     title: "Conciencia Forest", artist: "Frantic Noise", release: "The Void: Disintegration", label: "Dark Prisma Records", year: 2008,
     url: "https://darkprisma.bandcamp.com/track/frantic-noise-conciencia-forest", platform: "Bandcamp", embed: { kind: "track", id: 526029524 },
+  },
+  {
+    title: "Charlie Box", artist: "Frantic Noise", release: "Dropland", label: "Kagdila Records", year: 2008,
+    url: "https://beatspace-kagdila.bandcamp.com/track/frantic-noise-charlie-box", platform: "Bandcamp", embed: { kind: "track", id: 3834463045 },
   },
   {
     title: "Blues Brothers (Twist Remix)", artist: "Frantic Noise", release: "Amalgama", label: "Dark Prisma Records", year: 2005,
