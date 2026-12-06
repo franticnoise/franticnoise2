@@ -175,7 +175,7 @@ body {
 .hero-content h1 span { color: var(--primary); }
 .release-byline { margin-top: .55rem; font-weight: 600; }
 .hero-description, .section-description, .store-copy > p:not(.eyebrow) {
-  max-width: 58ch;
+  max-width: 90ch;
   color: var(--muted-foreground);
   line-height: 1.65;
 }
