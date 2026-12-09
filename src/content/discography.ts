@@ -84,6 +84,10 @@ export const franticNoiseTrackCredits: readonly Credit[] = [
     url: "https://urbanantidoterecords.bandcamp.com/track/karash-frantic-noise-melting-pot", platform: "Bandcamp", embed: { kind: "track", id: 1212706440 },
   },
   {
+    title: "Zen Skies", artist: "Frantic Noise & Sattwa", release: "Remedy", label: "Urban Antidote Records", year: 2009,
+    url: "https://urbanantidoterecords.bandcamp.com/track/frantic-noise-sattwa-zen-skies", platform: "Bandcamp", embed: { kind: "track", id: 437029354 },
+  },
+  {
     title: "Conciencia Forest", artist: "Frantic Noise", release: "The Void: Disintegration", label: "Dark Prisma Records", year: 2008,
     url: "https://darkprisma.bandcamp.com/track/frantic-noise-conciencia-forest", platform: "Bandcamp", embed: { kind: "track", id: 526029524 },
   },
@@ -122,11 +126,11 @@ export const projectCredits: readonly { name: string; credits: readonly Credit[]
         url: "https://losttheoryrecords.bandcamp.com/track/megalopsy-derrames", platform: "Bandcamp", embed: { kind: "track", id: 1909535001 },
       },
       {
-        title: "Der Verloren Ziel (2007 Oldschool Mix)", artist: "Megalopsy", release: "Sanaton Audio Trips #6", label: "Sanaton Records", year: 2012,
+        title: "Der Verloren Ziel", artist: "Megalopsy", release: "Sanaton Audio Trips #6", label: "Sanaton Records", year: 2012,
         url: "https://musicbrainz.org/release/6081725e-c50b-4cf3-be67-a0851f3f8c06", platform: "MusicBrainz",
       },
       {
-        title: "Zasas (Remix)", artist: "Megalopsy", release: "From Psycrowdelica With Love", label: "Psycrowdelica", year: 2014,
+        title: "Zasas (Rmx)", artist: "Megalopsy", release: "From Psycrowdelica With Love", label: "Psycrowdelica", year: 2014,
         url: "https://psycrowdelica.bandcamp.com/track/zasas-rmx-150", platform: "Bandcamp", embed: { kind: "track", id: 3511832620 },
       },
     ],
@@ -139,7 +143,7 @@ export const projectCredits: readonly { name: string; credits: readonly Credit[]
         url: "https://soundcloud.com/fractalgauchos/psykovsky-kashyyyk-and-fractal", platform: "SoundCloud",
       },
       {
-        title: "El Fua 158", artist: "Fractal Gauchos & Arcek", release: "Traversable Wormholes", label: "Fractal Nebula Records", year: 2017,
+        title: "El Fua", artist: "Fractal Gauchos & Arcek", release: "Traversable Wormholes", label: "Fractal Nebula Records", year: 2017,
         url: "https://fractalnebularecords.bandcamp.com/track/fractal-gauchos-vs-arcek-el-fua-158", platform: "Bandcamp", embed: { kind: "track", id: 1700980954 },
       },
       {
@@ -156,7 +160,7 @@ export const projectCredits: readonly { name: string; credits: readonly Credit[]
         url: "https://pleiadianrecords.bandcamp.com/track/omg", platform: "Bandcamp", embed: { kind: "track", id: 1041509840 },
       },
       {
-        title: "8 Thoughts Into Music", artist: "Marauders", release: "Unknown Dosage", label: "Namo Records", year: 2026,
+        title: "Thoughts Into Music", artist: "Marauders", release: "Unknown Dosage", label: "Namo Records", year: 2026,
         url: "https://namorecords.bandcamp.com/track/marauders-8-thoughts-into-music", platform: "Bandcamp", embed: { kind: "track", id: 2581852156 },
       },
     ],
