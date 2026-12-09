@@ -24,6 +24,14 @@ export const franticNoiseTrackCredits: readonly Credit[] = [
     url: "https://pleiadianrecords.bandcamp.com/track/supernovae", platform: "Bandcamp", embed: { kind: "track", id: 1485817153 },
   },
   {
+    title: "Mental Nebula", artist: "Frantic Noise & Audiopathik", release: "Star Beings 3", label: "Pleiadian Records", year: 2023,
+    url: "https://pleiadianrecords.bandcamp.com/track/mental-nebula", platform: "Bandcamp", embed: { kind: "track", id: 2228611279 },
+  },
+  {
+    title: "2Step Hitech", artist: "Virtuanoise & Frantic Noise", release: "Together To Get There", label: "Azimov Records", year: 2022,
+    url: "https://azimovrecords.bandcamp.com/track/2step-hitech", platform: "Bandcamp", embed: { kind: "track", id: 4118174687 },
+  },
+  {
     title: "Nasa V2", artist: "Frantic Noise", release: "Spirit Gust", label: "Lyserjunks Productions", year: 2021,
     url: "https://lyserjunksproductions.bandcamp.com/track/cd201-frantic-noise-nasa-v2-163-bpm", platform: "Bandcamp", embed: { kind: "track", id: 474379988 },
   },
@@ -116,6 +124,10 @@ export const projectCredits: readonly { name: string; credits: readonly Credit[]
       {
         title: "Der Verloren Ziel (2007 Oldschool Mix)", artist: "Megalopsy", release: "Sanaton Audio Trips #6", label: "Sanaton Records", year: 2012,
         url: "https://musicbrainz.org/release/6081725e-c50b-4cf3-be67-a0851f3f8c06", platform: "MusicBrainz",
+      },
+      {
+        title: "Zasas (Remix)", artist: "Megalopsy", release: "From Psycrowdelica With Love", label: "Psycrowdelica", year: 2014,
+        url: "https://psycrowdelica.bandcamp.com/track/zasas-rmx-150", platform: "Bandcamp", embed: { kind: "track", id: 3511832620 },
       },
     ],
   },
