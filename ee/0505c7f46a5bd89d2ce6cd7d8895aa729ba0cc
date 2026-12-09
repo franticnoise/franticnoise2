@@ -1,0 +1,20 @@
+src/content/discography.ts
+  s_9d576f4f3339f2::t_1603a0b4835713 26-33
+  s_9d576f4f3339f2::t_7f5c3d5d15db34 128-131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ee0505c7f46a5bd89d2ce6cd7d8895aa729ba0cc",
+  "prompts": {},
+  "sessions": {
+    "s_9d576f4f3339f2": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "192545fa-0797-44c2-9d97-47772bacc309",
+        "model": "unknown"
+      },
+      "human_author": "Matias Benamo <mbenamo+cisco@cisco.com>"
+    }
+  }
+}
