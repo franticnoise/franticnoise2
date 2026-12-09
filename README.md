@@ -23,9 +23,9 @@ Catalog cards use the `title` in [the Gumroad catalog data](./src/gumroad.json).
 
 Music Tutorials keeps a direct YouTube link for each video. Browsers without the media codecs required by the embeds (such as the VS Code preview on some platforms) show thumbnails instead.
 
-The Music menu and Released Music page link directly to the Frantic Noise artist profile on Spotify.
+The Music menu links directly to the Frantic Noise artist profile on Spotify. The Released Music header has compact links to the Discogs and Spotify artist profiles.
 
-Released Music (`/?page=bandcamp`) keeps the existing album grid and lists selected tracks and collaborations from [the discography data](./src/content/discography.ts). The **Other projects** section shows Megalopsy, Fractal Gauchos, and Marauders in one shared grid, newest releases first. Credit cards use Bandcamp's default small player for 40px cover thumbnails; omit the `artwork` parameter for this layout. Use a track-specific Bandcamp ID for compilation appearances, remixes, and features, and include a direct listening or credit link when no Bandcamp player is available.
+Released Music (`/?page=bandcamp`) keeps the existing album grid and lists selected tracks and collaborations from [the discography data](./src/content/discography.ts). Each heading shows the number of entries in its section. The **Other projects** section shows Megalopsy, Fractal Gauchos, and Marauders in one shared grid, newest releases first. Credit cards use Bandcamp's default small player for 40px cover thumbnails; omit the `artwork` parameter for this layout. Use a track-specific Bandcamp ID for compilation appearances, remixes, and features, and include a direct listening or credit link when no Bandcamp player is available.
 
 ## Production Bible
 

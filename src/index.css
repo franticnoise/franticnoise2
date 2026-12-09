@@ -254,11 +254,13 @@ body {
 .album-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .album-player, .video-player, .mix-player { width: 100%; border: 1px solid var(--border); border-radius: .75rem; background: #171020; }
 .album-player { aspect-ratio: 1; }
-.release-nav { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; }
+.release-links, .release-nav { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; }
+.release-links { gap: .4rem .85rem; font-size: .875rem; }
 .release-sections { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; padding: 0 var(--panel-padding) var(--panel-padding); }
 .release-sections section { scroll-margin-top: 1rem; }
 .release-sections section + section { border-top: 1px solid var(--border); padding-top: 1.5rem; }
 .release-sections h2 { font: 700 clamp(1.4rem, 3vw, 2rem)/1.2 var(--font-display); margin-bottom: 1rem; }
+.release-count { margin-inline-start: .25rem; vertical-align: middle; font-variant-numeric: tabular-nums; }
 .release-sections .album-grid { padding: 0; }
 .release-project-names { margin-bottom: 1rem; }
 .release-credits { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: .8rem; }

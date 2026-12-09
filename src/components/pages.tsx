@@ -81,6 +81,7 @@ export function Home() {
 }
 
 const albumIds = [91420019, 661838934, 2748225599, 1953394912, 3528784085, 37931158, 604197700, 1031489454]
+const otherProjectCredits = projectCredits.flatMap(({ credits }) => credits).sort((a, b) => b.year - a.year)
 
 function CreditList({ credits }: { credits: typeof franticNoiseTrackCredits }) {
   return (
@@ -111,11 +112,10 @@ function Discography() {
       <CardHeader className="section-heading">
         <p className="eyebrow"><AudioLines aria-hidden="true" /> Music</p>
         <h1>{pages.bandcamp.title}</h1>
-        <p className="section-description">
-          Explore albums, compilation tracks, collaborations, and other projects. Find more on{" "}
-          <a href="https://www.discogs.com/es/artist/394081-Frantic-Noise">Discogs</a> and{" "}
-          <a href={spotifyArtistUrl}>Spotify</a>.
-        </p>
+        <div className="release-links">
+          <a className="inline-link" href="https://www.discogs.com/es/artist/394081-Frantic-Noise">Discogs</a>
+          <a className="inline-link" href={spotifyArtistUrl}>Spotify</a>
+        </div>
         <nav className="release-nav" aria-label="Released music sections">
           <a className="inline-link" href="#release-albums">Albums &amp; EPs</a>
           <a className="inline-link" href="#release-compilations">Tracks &amp; collaborations</a>
@@ -124,7 +124,10 @@ function Discography() {
       </CardHeader>
       <CardContent className="release-sections">
         <section id="release-albums" aria-labelledby="release-albums-title">
-          <h2 id="release-albums-title">Albums &amp; EPs</h2>
+          <h2 id="release-albums-title">
+            Albums &amp; EPs{" "}
+            <Badge variant="secondary" className="release-count">{albumIds.length}<span className="sr-only"> releases</span></Badge>
+          </h2>
           <div className="media-grid album-grid">
             {albumIds.map((id, index) => (
               <MediaFrame key={id} src={bandcampPlayer("album", id)} title={`Released Music ${index + 1}`} className="album-player" />
@@ -132,13 +135,19 @@ function Discography() {
           </div>
         </section>
         <section id="release-compilations" aria-labelledby="release-compilations-title">
-          <h2 id="release-compilations-title">Frantic Noise tracks &amp; collaborations</h2>
+          <h2 id="release-compilations-title">
+            Frantic Noise tracks &amp; collaborations{" "}
+            <Badge variant="secondary" className="release-count">{franticNoiseTrackCredits.length}<span className="sr-only"> tracks</span></Badge>
+          </h2>
           <CreditList credits={franticNoiseTrackCredits} />
         </section>
         <section id="release-projects" aria-labelledby="release-projects-title">
-          <h2 id="release-projects-title">Other projects</h2>
+          <h2 id="release-projects-title">
+            Other projects{" "}
+            <Badge variant="secondary" className="release-count">{otherProjectCredits.length}<span className="sr-only"> credits</span></Badge>
+          </h2>
           <p className="section-description release-project-names">{projectCredits.map(({ name }) => name).join(" · ")}</p>
-          <CreditList credits={projectCredits.flatMap(({ credits }) => credits).sort((a, b) => b.year - a.year)} />
+          <CreditList credits={otherProjectCredits} />
         </section>
       </CardContent>
     </Card>
