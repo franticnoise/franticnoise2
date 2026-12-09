@@ -7,7 +7,7 @@ type Credit = {
   url: string
 } & (
   | { platform: "Bandcamp"; embed: { kind: "album" | "track"; id: number } }
-  | { platform: "Apple Music" | "MusicBrainz" | "SoundCloud"; embed?: never }
+  | { platform: "MusicBrainz" | "SoundCloud" | "Spotify"; embed?: never }
 )
 
 export const franticNoiseTrackCredits: readonly Credit[] = [
@@ -97,11 +97,11 @@ export const franticNoiseTrackCredits: readonly Credit[] = [
   },
   {
     title: "Blues Brothers (Twist Remix)", artist: "Frantic Noise", release: "Amalgama", label: "Dark Prisma Records", year: 2005,
-    url: "https://music.apple.com/us/album/amalgama/260058207", platform: "Apple Music",
+    url: "https://open.spotify.com/track/6DWipUbBvoTXTjf42rMVWN", platform: "Spotify",
   },
   {
     title: "Balada Hardtrance", artist: "Frantic Noise & Pragmatix", release: "Amalgama", label: "Dark Prisma Records", year: 2005,
-    url: "https://music.apple.com/us/album/amalgama/260058207", platform: "Apple Music",
+    url: "https://open.spotify.com/track/7oXmrGSUBiDpa7kCBqjMUt", platform: "Spotify",
   },
 ]
 
@@ -123,11 +123,11 @@ export const projectCredits: readonly { name: string; credits: readonly Credit[]
       },
       {
         title: "Melting Ink", artist: "Megalopsy", release: "Psycrowdelica (Home Edition Psycrowded)", label: "Mindwaves Music", year: 2008,
-        url: "https://music.apple.com/us/album/melting-ink/1747985913?i=1747986144", platform: "Apple Music",
+        url: "https://open.spotify.com/track/4kccXAojn1udaLBaQh7pR9", platform: "Spotify",
       },
       {
         title: "Maleficio - Original Mix", artist: "Megalopsy", release: "Knowledge of Darkology", label: "Plutonic Records", year: 2007,
-        url: "https://music.apple.com/us/album/maleficio/955001836?i=955001850", platform: "Apple Music",
+        url: "https://open.spotify.com/track/54J1EfHlhSE0xRKPe33q3m", platform: "Spotify",
       },
       {
         title: "Derrames", artist: "Megalopsy", release: "Forest Frequencies", label: "Lost Theory Records", year: 2009,
@@ -143,7 +143,7 @@ export const projectCredits: readonly { name: string; credits: readonly Credit[]
       },
       {
         title: "Megalupis", artist: "Megalopsy", release: "Amalgama", label: "Dark Prisma Records", year: 2005,
-        url: "https://music.apple.com/us/album/megalupis/260058207?i=260058988", platform: "Apple Music",
+        url: "https://open.spotify.com/track/6S76nzpcjDtbtJxXm3QFdi", platform: "Spotify",
       },
     ],
   },
