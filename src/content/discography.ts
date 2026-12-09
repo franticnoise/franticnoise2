@@ -52,7 +52,7 @@ export const franticNoiseTrackCredits: readonly Credit[] = [
     url: "https://tyamat.bandcamp.com/track/tyamat-frantic-noise-alien-devices-175-bpm", platform: "Bandcamp", embed: { kind: "track", id: 3982376202 },
   },
   {
-    title: "Cachorros do Mangue", artist: "Kayros vs. Frantic Noise vs. Alpscore", release: "Milkshake Overdose", label: "Black Out Records", year: 2019,
+    title: "Cachorros do Mangue", artist: "Kayros & Frantic Noise & Alpscore", release: "Milkshake Overdose", label: "Black Out Records", year: 2019,
     url: "https://blackoutrec.bandcamp.com/track/cachorros-do-mangue-174", platform: "Bandcamp", embed: { kind: "track", id: 3767815889 },
   },
   {
@@ -122,6 +122,14 @@ export const projectCredits: readonly { name: string; credits: readonly Credit[]
         url: "https://psylife.bandcamp.com/track/zalig", platform: "Bandcamp", embed: { kind: "track", id: 3076396806 },
       },
       {
+        title: "Melting Ink", artist: "Megalopsy", release: "Psycrowdelica (Home Edition Psycrowded)", label: "Mindwaves Music", year: 2008,
+        url: "https://music.apple.com/us/album/melting-ink/1747985913?i=1747986144", platform: "Apple Music",
+      },
+      {
+        title: "Maleficio - Original Mix", artist: "Megalopsy", release: "Knowledge of Darkology", label: "Plutonic Records", year: 2007,
+        url: "https://music.apple.com/us/album/maleficio/955001836?i=955001850", platform: "Apple Music",
+      },
+      {
         title: "Derrames", artist: "Megalopsy", release: "Forest Frequencies", label: "Lost Theory Records", year: 2009,
         url: "https://losttheoryrecords.bandcamp.com/track/megalopsy-derrames", platform: "Bandcamp", embed: { kind: "track", id: 1909535001 },
       },
@@ -132,6 +140,10 @@ export const projectCredits: readonly { name: string; credits: readonly Credit[]
       {
         title: "Zasas (Rmx)", artist: "Megalopsy", release: "From Psycrowdelica With Love", label: "Psycrowdelica", year: 2014,
         url: "https://psycrowdelica.bandcamp.com/track/zasas-rmx-150", platform: "Bandcamp", embed: { kind: "track", id: 3511832620 },
+      },
+      {
+        title: "Megalupis", artist: "Megalopsy", release: "Amalgama", label: "Dark Prisma Records", year: 2005,
+        url: "https://music.apple.com/us/album/megalupis/260058207?i=260058988", platform: "Apple Music",
       },
     ],
   },
