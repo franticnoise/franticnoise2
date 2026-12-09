@@ -1,6 +1,7 @@
 export const storeUrl = "https://franticnoise.gumroad.com"
 export const releaseUrl = "https://pleiadianrecords.bandcamp.com/album/ruminative"
 export const spotifyArtistUrl = "https://open.spotify.com/intl-es/artist/3HH7JaVMNY6xpoL3hriQeI"
+export const discogsArtistUrl = "https://www.discogs.com/es/artist/394081-Frantic-Noise"
 export const fidgetSpinnaUrl = "https://fidget-spinna.vercel.app/"
 
 export const pages = {

@@ -101,7 +101,7 @@ body {
   color: var(--foreground);
 }
 .nav-control [class*="nav-chevron"] { width: .8rem; height: .8rem; }
-.store-link { justify-self: end; grid-row: 1; grid-column: 3; }
+.header-actions { display: flex; gap: .5rem; justify-self: end; grid-row: 1; grid-column: 3; }
 
 .site-menu {
   min-width: 13.5rem;
@@ -254,8 +254,36 @@ body {
 .album-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .album-player, .video-player, .mix-player { width: 100%; border: 1px solid var(--border); border-radius: .75rem; background: #171020; }
 .album-player { aspect-ratio: 1; }
-.release-links, .release-nav { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; }
-.release-links { gap: .4rem .85rem; font-size: .875rem; }
+.release-nav { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .4rem; }
+.release-nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 2.5rem;
+  padding: .35rem .4rem .35rem 1rem;
+  border: 1px solid var(--control-border);
+  border-radius: 999px;
+  background: #1f1629;
+  color: var(--foreground);
+  font-size: .9rem;
+  font-weight: 550;
+  transition: border-color .15s, background-color .15s;
+}
+.release-nav-link:hover { border-color: var(--primary); background: var(--accent); }
+.release-nav-count {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.75rem;
+  height: 1.75rem;
+  padding-inline: .45rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--primary);
+  font-size: .8rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.release-nav-link:hover .release-nav-count { background: var(--primary); color: var(--primary-foreground); }
 .release-sections { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; padding: 0 var(--panel-padding) var(--panel-padding); }
 .release-sections section { scroll-margin-top: 1rem; }
 .release-sections section + section { border-top: 1px solid var(--border); padding-top: 1.5rem; }
@@ -307,7 +335,7 @@ body {
   .header-layout { grid-template-columns: 1fr auto; gap: .35rem 1rem; padding-block: .7rem .4rem; }
   .main-nav { grid-row: 2; grid-column: 1 / -1; }
   .nav-control:first-child { margin-left: -.25rem; }
-  .store-link { grid-row: 1; grid-column: 2; }
+  .header-actions { grid-row: 1; grid-column: 2; }
 }
 
 @media (max-width: 60rem) {
@@ -328,6 +356,10 @@ body {
 
 @media (max-width: 31rem) {
   .catalog-grid, .album-grid { grid-template-columns: minmax(0, 1fr); }
+  .brand img { width: 3.25rem; }
+  .header-actions { gap: .35rem; }
+  .header-actions a { padding-inline: .6rem; font-size: .8125rem; }
+  .header-actions svg { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {

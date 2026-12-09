@@ -9,7 +9,7 @@ import { Card, CardContent, CardHeader } from "@/components/ui/card"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { franticNoiseTrackCredits, projectCredits } from "@/content/discography"
-import { fidgetSpinnaUrl, pageLink, pages, releaseUrl, spotifyArtistUrl, storeUrl } from "@/site"
+import { fidgetSpinnaUrl, pageLink, pages, releaseUrl, storeUrl } from "@/site"
 
 function MediaFrame({ src, title, className }: { src: string; title: string; className: string }) {
   return <iframe src={src} title={title} className={className} loading="lazy"
@@ -112,14 +112,17 @@ function Discography() {
       <CardHeader className="section-heading">
         <p className="eyebrow"><AudioLines aria-hidden="true" /> Music</p>
         <h1>{pages.bandcamp.title}</h1>
-        <div className="release-links">
-          <a className="inline-link" href="https://www.discogs.com/es/artist/394081-Frantic-Noise">Discogs</a>
-          <a className="inline-link" href={spotifyArtistUrl}>Spotify</a>
-        </div>
         <nav className="release-nav" aria-label="Released music sections">
-          <a className="inline-link" href="#release-albums">Albums &amp; EPs</a>
-          <a className="inline-link" href="#release-compilations">Tracks &amp; collaborations</a>
-          <a className="inline-link" href="#release-projects">Other projects</a>
+          {([
+            ["release-albums", "Albums & EPs", albumIds.length],
+            ["release-compilations", "Tracks & collaborations", franticNoiseTrackCredits.length],
+            ["release-projects", "Other projects", otherProjectCredits.length],
+          ] as const).map(([id, label, count]) => (
+            <a key={id} className="release-nav-link" href={`#${id}`}>
+              {label}
+              <span className="release-nav-count">{count}</span>
+            </a>
+          ))}
         </nav>
       </CardHeader>
       <CardContent className="release-sections">

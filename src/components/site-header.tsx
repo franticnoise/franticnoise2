@@ -9,7 +9,7 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu"
-import { fidgetSpinnaUrl, pageLink, pages, spotifyArtistUrl, storeUrl, type Page } from "@/site"
+import { discogsArtistUrl, fidgetSpinnaUrl, pageLink, pages, spotifyArtistUrl, storeUrl, type Page } from "@/site"
 
 const music = ["bandcamp", "videos", "soundcloud"] as const
 const production = [
@@ -26,12 +26,12 @@ const socials = [
 ] as const
 
 function SectionMenu({
-  label, icon: Icon, links, externalLink, page, focusContent,
+  label, icon: Icon, links, externalLinks = [], page, focusContent,
 }: {
   label: string
   icon: typeof AudioLines
   links: readonly Page[]
-  externalLink?: { label: string; href: string }
+  externalLinks?: readonly { label: string; href: string }[]
   page: Page | null
   focusContent: () => void
 }) {
@@ -62,11 +62,11 @@ function SectionMenu({
             </Link>
           </DropdownMenuItem>
         ))}
-        {externalLink && (
-          <DropdownMenuItem asChild>
-            <a href={externalLink.href}>{externalLink.label}<ArrowUpRight className="ml-auto" aria-hidden="true" /></a>
+        {externalLinks.map(({ label, href }) => (
+          <DropdownMenuItem key={href} asChild>
+            <a href={href}>{label}<ArrowUpRight className="ml-auto" aria-hidden="true" /></a>
           </DropdownMenuItem>
-        )}
+        ))}
       </DropdownMenuContent>
     </DropdownMenu>
   )
@@ -83,15 +83,20 @@ export function SiteHeader({ page, focusContent }: { page: Page | null; focusCon
             <small>Music / Sound design</small>
           </span>
         </Link>
-        <Button variant="outline" className="store-link" asChild>
-          <a href={storeUrl}>Gumroad <ArrowUpRight aria-hidden="true" /></a>
-        </Button>
+        <div className="header-actions">
+          <Button variant="outline" asChild>
+            <a href={spotifyArtistUrl}>Spotify <ArrowUpRight aria-hidden="true" /></a>
+          </Button>
+          <Button variant="outline" asChild>
+            <a href={storeUrl}>Gumroad <ArrowUpRight aria-hidden="true" /></a>
+          </Button>
+        </div>
         <nav className="main-nav" aria-label="Main navigation">
           <Button variant="ghost" className="nav-control" asChild>
             <Link to={pageLink("landing")} aria-current={page === "landing" ? "page" : undefined}>Home</Link>
           </Button>
           <SectionMenu label="Music" icon={AudioLines} links={music}
-            externalLink={{ label: "Spotify", href: spotifyArtistUrl }}
+            externalLinks={[{ label: "Spotify", href: spotifyArtistUrl }, { label: "Discogs", href: discogsArtistUrl }]}
             page={page} focusContent={focusContent} />
           <Button variant="ghost" className="nav-control" asChild>
             <Link to={pageLink("presets")} aria-current={page === "presets" ? "page" : undefined}>
@@ -99,7 +104,7 @@ export function SiteHeader({ page, focusContent }: { page: Page | null; focusCon
             </Link>
           </Button>
           <SectionMenu label="Production" icon={Wrench} links={production}
-            externalLink={{ label: "Fidget Spinna", href: fidgetSpinnaUrl }}
+            externalLinks={[{ label: "Fidget Spinna", href: fidgetSpinnaUrl }]}
             page={page === "production-bible-reader" ? "production-bible" : page} focusContent={focusContent} />
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
