@@ -1,0 +1,32 @@
+src/components/pages.tsx
+  s_ef293da6f17722::t_654d7f343d64a6 12
+  s_ef293da6f17722::t_83c0b00e9af021 116-125
+src/index.css
+  s_ef293da6f17722::t_30a6d583f8406e 359-362
+  s_ef293da6f17722::t_39967a04c991a5 104
+  s_ef293da6f17722::t_972b09cc8c722d 257-286,338
+src/components/site-header.tsx
+  s_ef293da6f17722::t_b0167f667ad30d 65-67,69
+  s_ef293da6f17722::t_ed2266f8245869 86-93
+  s_ef293da6f17722::t_047fcff99dc990 12,29,34
+  s_ef293da6f17722::t_d4302c7f719ee6 99
+  s_ef293da6f17722::t_e9f6fcbaba82d8 107
+src/site.ts
+  s_ef293da6f17722::t_c36b1f3bd8271d 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c7830be40cd0eaece46da89edc3dba74596607db",
+  "prompts": {},
+  "sessions": {
+    "s_ef293da6f17722": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "cb6ad478-c551-484c-a382-3029adbcf341",
+        "model": "unknown"
+      },
+      "human_author": "Matias Benamo <mbenamo+cisco@cisco.com>"
+    }
+  }
+}
