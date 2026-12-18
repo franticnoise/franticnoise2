@@ -12,6 +12,10 @@ type Credit = {
 
 export const franticNoiseTrackCredits: readonly Credit[] = [
   {
+    title: "432 Hz", artist: "Extraterrestrial & Frantic Noise", release: "The 7th Sister", label: "Pleiadian Records", year: 2026,
+    url: "https://pleiadianrecords.bandcamp.com/track/extraterrestrial-frantic-noise-432-hz", platform: "Bandcamp", embed: { kind: "track", id: 2772070561 },
+  },
+  {
     title: "Voices", artist: "Frantic Noise", release: "Unknown Dosage", label: "Namo Records", year: 2026,
     url: "https://namorecords.bandcamp.com/track/frantic-noise-voices", platform: "Bandcamp", embed: { kind: "track", id: 2535022231 },
   },
